@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cursiOSNOVA", "cursiOSNOVA\cursiOSNOVA.csproj", "{4E8291A7-1799-4CBE-BB90-E57333E21C79}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4E8291A7-1799-4CBE-BB90-E57333E21C79}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E8291A7-1799-4CBE-BB90-E57333E21C79}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E8291A7-1799-4CBE-BB90-E57333E21C79}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E8291A7-1799-4CBE-BB90-E57333E21C79}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C7830685-8A96-469E-ABEE-36A9B5D2F92C}
+	EndGlobalSection
+EndGlobal
